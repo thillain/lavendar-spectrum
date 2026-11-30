@@ -9,6 +9,7 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@astrojs/cloudflare": "^14.4.9",
     "@astrojs/mdx": "8.1.6",
     "@astrojs/rss": "4.0.19",
     "@astrojs/sitemap": "3.7.6",
@@ -17,7 +18,7 @@
     "dlx": "^0.2.1",
     "tailwindcss": "^4.3.5"
   },
-  "packageManager": "yarn@4.19.0",
+  "packageManager": "pnpm@12.23.0",
   "devDependencies": {
     "vite": "^8.3.8"
   }
