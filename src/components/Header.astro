@@ -2,76 +2,83 @@
 import HeaderLink from "./HeaderLink.astro";
 
 interface Props {
-	title: string;
-	description: string;
+  title: string;
+  description: string;
 }
 
 const { title, description } = Astro.props;
 ---
 
 <header>
-	<div class="header-section">
-		<div class="header-frame">
-			<h1>{title}</h1>
-			<h2>{description}</h2>
-		</div>
-	</div>
+  <div class="header-section">
+    <div class="header-frame">
+      <h1>{title}</h1>
+      <h2>{description}</h2>
+    </div>
+    <div class="img-frame">
+      <img
+        id="propic"
+        src="/img/face31.jpeg"
+        alt="kaizen"
+      />
+    </div>
+  </div>
 </header>
 <nav>
-	<HeaderLink href="/">home</HeaderLink>
-	<HeaderLink href="/blog">blog</HeaderLink>
+  <HeaderLink href="/">home</HeaderLink>
+  <HeaderLink href="/blog">blog</HeaderLink>
 </nav>
 <style>
-	header {
-		background: var(--cassidoo-white);
-		width: 720px;
-		max-width: calc(100% - 2rem);
-		margin: auto;
-		padding: 1rem;
-	}
-	h2 {
-		margin: 1.5rem 0;
-	}
+  header {
+    background: var(--cassidoo-white);
+    width: 720px;
+    max-width: calc(100% - 2rem);
+    margin: auto;
+    padding: 1rem;
+  }
+  h2 {
+    margin: 1.5rem 0;
+  }
 
-	h2 a,
-	h2 a.active {
-		text-decoration: none;
-	}
-	nav {
-		display: flex;
-		align-items: center;
-		justify-content: flex-start;
-		position: sticky;
-		top: 0;
-		text-align: center;
-		background: var(--transwhite);
-		-webkit-backdrop-filter: blur(1px);
-		backdrop-filter: blur(1px);
-		padding: 0rem 1rem;
-	}
-	nav a {
-		padding: 0.5rem 0.5rem;
-		color: var(--black);
-		border-bottom: 4px solid transparent;
-		text-decoration: none;
-	}
-	nav a.active {
-		text-decoration: none;
-		border-bottom-color: var(--accent);
-	}
-	.header-section {
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		flex-wrap: wrap;
-	}
-	.social-links,
-	.social-links a {
-		display: flex;
-	}
-	@media (max-width: 720px) {
-		.social-links {
-			display: none;
-		}
-	}
+  h2 a,
+  h2 a.active {
+    text-decoration: none;
+  }
+  nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    position: sticky;
+    top: 0;
+    text-align: center;
+    background: var(--transwhite);
+    -webkit-backdrop-filter: blur(1px);
+    backdrop-filter: blur(1px);
+    padding: 0rem 1rem;
+  }
+  nav a {
+    padding: 0.5rem 0.5rem;
+    color: var(--black);
+    border-bottom: 4px solid transparent;
+    text-decoration: none;
+  }
+  nav a.active {
+    text-decoration: none;
+    border-bottom-color: var(--accent);
+  }
+  .header-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .social-links,
+  .social-links a {
+    display: flex;
+  }
+  @media (max-width: 720px) {
+    .social-links {
+      display: none;
+    }
+  }
 </style>

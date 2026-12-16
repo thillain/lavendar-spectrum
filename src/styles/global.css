@@ -306,6 +306,24 @@ ul.tags-list {
 
 .header-frame {
 	max-width: clamp(350px, 400px, 500px);
+	width: 350px;
+}
+
+.img-frame {
+	border-radius: 50%;
+	width: 200px;
+	height: 200px;
+	margin: 10px 0;
+	position: relative;
+	overflow: hidden;
+}
+
+.img-frame img {
+	height: 100%;
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	transform: translate(-50%, -50%);
 }
 
 .tag-title {
